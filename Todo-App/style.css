@@ -1,0 +1,113 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: 'Poppins', sans-serif; 
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+  color: white;
+}
+
+h2 { 
+  text-align: center; 
+  margin-bottom: 20px; 
+  font-weight: 600; 
+}
+
+.input-box {
+  display: flex;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ff9f43;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  flex-shrink: 0;
+}
+button:hover { 
+  background: #e67e22; 
+}
+
+ul { 
+  list-style: none; 
+  padding: 0; 
+  max-height: 300px; 
+  overflow-y: auto; 
+}
+
+li {
+  background: rgba(255,255,255,0.2);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* ✅ centers the cross button */
+  transition: 0.3s;
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li.completed { 
+  text-decoration: line-through; 
+  opacity: 0.6; 
+}
+
+li button {
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+  display: flex;             /* ✅ centers X inside button */
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+li button:hover {
+  background: darkred;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+}
